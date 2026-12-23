@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,10:1a1b27,30:4c1d95,50:7c3aed,70:6d28d9,90:1a1b27,100:0d1117&height=220&section=header&text=Lev%20Nikitin&fontSize=72&fontColor=e2e8f0&fontAlignY=35&desc=Machine%20Learning%20Engineer%20%7C%20Data%20Scientist%20%7C%20Software%20Engineer&descSize=18&descColor=a78bfa&descAlignY=55&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,10:1a1b27,30:4c1d95,50:7c3aed,70:6d28d9,90:1a1b27,100:0d1117&height=220&section=header&text=Lev%20Nikitin&fontSize=72&fontColor=e2e8f0&fontAlignY=35&desc=ML%20Engineer%20%7C%20LLM%20%26%20RAG%20%7C%20NLP&descSize=18&descColor=a78bfa&descAlignY=55&animation=fadeIn" />
 
 <br/>
 
@@ -14,7 +14,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%F0%9F%94%AC+ML+Engineer+%7C+Building+Intelligent+Systems;%F0%9F%8E%93+CS+Student+%40+MUCTR+%7C+Moscow%2C+Russia;%F0%9F%9A%80+NLP+%C2%B7+Classical+ML+%C2%B7+FastAPI+%C2%B7+Production+ML" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=800&height=100&lines=%F0%9F%94%AC+ML+Engineer+%7C+Building+Intelligent+Systems;%F0%9F%8E%93+CS+Student+%40+MUCTR+%7C+Moscow%2C+Russia;%F0%9F%9A%80+NLP+%C2%B7+LLM+%C2%B7+RAG+%C2%B7+ML+Evaluation" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -63,17 +63,17 @@
 <div align="center">
 
 ```
-🧠 ML Engineer with hands-on production experience. 3rd-year CS student at MUCTR (Moscow),
-   strong foundation in algorithms, data structures, and OOP.
+🧠 ML Engineer at Samokat since March 2026. Fourth-year Computer Science student
+   at MUCTR (Moscow), bachelor's degree expected in 2027.
 
-🔬 Building NLP models for customer feedback analysis at scale — scikit-learn, Pandas, FastAPI.
-   Grew from service analyst to ML Engineer within 6 months.
+🔬 Developing ML/NLP models for customer support classification and RAG systems
+   for knowledge-base retrieval and LLM-generated answers.
 
-🛠️ Designed & shipped ABS VPN — an ML-powered traffic obfuscation system with KDE models
-   in production, beating real-world DPI detection.
+🛠️ Building Tessera, a personal macOS AI assistant for LLM routing and document retrieval.
+   Evaluating retrieval quality, latency, cost, citation correctness and abstention.
 
-📊 2+ years of commercial experience in analytics, metrics, and process optimization.
-   Karpov.Courses ML/DS track graduate.
+📊 Background in customer-service analytics (CSI, NPS, FCR) and business operations.
+   Karpov.Courses — Machine Learning / Data Science.
 ```
 
 </div>
@@ -84,7 +84,7 @@
 
 | 🎯 Open To |
 |:---|
-| `ML Engineer / Data Scientist roles` · `NLP & CV Research Collaborations` · `Open Source AI Projects` · `Kaggle Competitions` |
+| `Junior AI / ML Engineer roles` · `LLM / RAG engineering` · `NLP research` · `Open Source AI Projects` |
 
 </div>
 
@@ -113,16 +113,14 @@
 <br/>
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,go,java&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=python,swift,java&theme=dark&perline=10" />
 </a>
 
 <br/>
 <br/>
 
-![Python](https://img.shields.io/badge/Python-Primary-7c3aed?style=flat-square&logo=python&logoColor=white&labelColor=0d1117)
-![Go](https://img.shields.io/badge/Go-Basic-6d28d9?style=flat-square&logo=go&logoColor=white&labelColor=0d1117)
-![Java](https://img.shields.io/badge/Java-Core%20%2B%20Spring-4c1d95?style=flat-square&logo=openjdk&logoColor=white&labelColor=0d1117)
-![SQL](https://img.shields.io/badge/SQL-Intermediate-7c3aed?style=flat-square&logo=postgresql&logoColor=white&labelColor=0d1117)
+![Python](https://img.shields.io/badge/Python-7c3aed?style=flat-square&logo=python&logoColor=white&labelColor=0d1117)
+![SQL](https://img.shields.io/badge/SQL-7c3aed?style=flat-square&logo=postgresql&logoColor=white&labelColor=0d1117)
 
 <br/>
 
@@ -131,7 +129,7 @@
 <br/>
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark&perline=10" />
 </a>
 
 <br/>
@@ -151,17 +149,16 @@
 <br/>
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=fastapi,postgresql,sqlite,spring&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=fastapi,postgresql,sqlite,redis&theme=dark&perline=10" />
 </a>
 
 <br/>
 <br/>
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-ML_Services-7c3aed?style=flat-square&logo=fastapi&logoColor=white&labelColor=0d1117)
-![aiogram](https://img.shields.io/badge/aiogram_3-Telegram_Bots-6d28d9?style=flat-square&logo=telegram&logoColor=white&labelColor=0d1117)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4c1d95?style=flat-square&logo=postgresql&logoColor=white&labelColor=0d1117)
 ![SQLite](https://img.shields.io/badge/SQLite-Embedded_DB-7c3aed?style=flat-square&logo=sqlite&logoColor=white&labelColor=0d1117)
-![Spring](https://img.shields.io/badge/Spring-Framework-6d28d9?style=flat-square&logo=spring&logoColor=white&labelColor=0d1117)
+![Redis](https://img.shields.io/badge/Redis-6d28d9?style=flat-square&logo=redis&logoColor=white&labelColor=0d1117)
 
 <br/>
 
@@ -202,15 +199,13 @@
 
 <div align="center">
 
-| Domain | Proficiency | Details |
-|:---|:---:|:---|
-| **Classical ML** | `████████░░` | Regression, Classification, Clustering, Ensemble Methods (scikit-learn) |
-| **Deep Learning** | `███████░░░` | Neural Networks, CNNs, RNNs, Transfer Learning (PyTorch) |
-| **Data Analysis** | `████████░░` | EDA, Feature Engineering, Statistical Analysis (Pandas, NumPy) |
-| **Data Visualization** | `████████░░` | Matplotlib, Seaborn, Plotly — insightful visual storytelling |
-| **NLP** | `██████░░░░` | Text Processing, Tokenization, Sentiment Analysis, Transformers |
-| **Computer Vision** | `██████░░░░` | Image Classification, Object Detection, OpenCV |
-| **SQL & Databases** | `███████░░░` | Complex queries, aggregations, PostgreSQL optimization |
+| Area | Methods and tools |
+|:---|:---|
+| **NLP / Classical ML** | Text classification, thematic grouping, scikit-learn |
+| **LLM & RAG** | Prompt Engineering, Context Engineering, BM25, FAISS, embeddings, reranking, hybrid retrieval |
+| **ML Evaluation** | Hit@k, Recall@k, citation validation, refusal quality, latency and cost; fundamentals of Precision, Recall and F1 |
+| **Data & Backend** | Python, pandas, NumPy, SQL, PostgreSQL, SQLite, FastAPI, REST API, Docker |
+| **Research** | LLM-as-a-judge, conformal risk control, PyTorch fundamentals |
 
 </div>
 
@@ -232,27 +227,41 @@
 
 <br/>
 
-<details>
-<summary><b>🔮 Adaptive Behavioral Stealth VPN (ABS VPN)</b> — ML-powered traffic obfuscation defeating DPI</summary>
+<details open>
+<summary><b>🧩 Tessera</b> — personal AI assistant for macOS</summary>
 
 <br/>
 
-> Production VPN service with ML-driven traffic obfuscation that generates unique patterns in real-time, bypassing Deep Packet Inspection of Russian ISPs. Deployed on VPS with a working Telegram bot for config distribution.
-
-<br/>
+An ongoing personal engineering project combining local and cloud LLMs in one interface, with automatic routing, fallbacks, document retrieval, citation checks and context management.
 
 | Aspect | Details |
 |:---|:---|
-| **Stack** | `Python` · `scikit-learn` · `FastAPI` · `aiogram 3` · `Go` · `AmneziaWG` · `SQLite` · `Linux` |
-| **ML Core** | KDE models (scikit-learn) in FastAPI microservice generate obfuscation parameters in real-time — each connection gets a unique traffic pattern so DPI can't learn the signature |
-| **Architecture** | ML API (Python/FastAPI) → Telegram bot (aiogram 3) for config distribution (QR + .conf) → Go proxy for closed-loop ML→transport demo → SQLite storage |
-| **Infrastructure** | VPS (Ubuntu): systemd services, ufw firewall, cron auto-cleanup of inactive peers, split-tunnel routing |
-| **Result** | AmneziaWG + ML obfuscation passed real DPI (MTS operator) — **10+ MiB lossless**, while Reality (VLESS) and vanilla WireGuard were blocked |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View_Repo-7c3aed?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/levqick/abs-vpn) |
+| **Stack** | Swift · SwiftUI · SQLite · Ollama · REST APIs · Codex CLI |
+| **Routing** | Five complexity levels; fallback models; automated routing tests |
+| **RAG experiments** | 1,200 retrieval evaluations and 170 generation records; BM25, E5, Qwen embeddings, RRF and reranking |
+| **Retrieval benchmark** | On 60 held-out Russian NoMIRACL queries, E5 Hit@4: 57/60 (95%) vs. BM25: 43/60 (71.7%); median retrieval latency ~7 ms after indexing. This measures retrieval, not end-to-end answer accuracy. |
+| **Context** | 72% reduction in context size in a controlled dialogue, retaining the latest request and constraints |
+| **Status** | Active development and evaluation; private source repository. AI-assisted development with tests and review. |
+
+</details>
 
 <br/>
 
-Designed and shipped a full-stack ML system end-to-end: from KDE model training and FastAPI serving to Telegram bot UX and production Linux deployment. The ML core continuously adapts obfuscation parameters so each VPN session looks like unique traffic — making signature-based DPI detection infeasible.
+<details>
+<summary><b>🎓 Bachelor's thesis</b> — Risk-controlled RAG</summary>
+
+Researching hybrid document retrieval (BM25 / FAISS), a cascade of LLM judges and conformal risk control for deciding when a RAG assistant should answer or abstain. Comparing retrieval and answer quality, coverage, cost and latency. Research is ongoing.
+
+</details>
+
+<br/>
+
+<details>
+<summary><b>🔮 Adaptive Behavioral Stealth VPN (ABS VPN)</b> — university team research project</summary>
+
+An experimental networking and machine-learning MVP developed as part of a university team project. The current public version is a research prototype, not a production-ready VPN.
+
+[View the public repository](https://github.com/levqick/VPN)
 
 </details>
 
@@ -263,21 +272,21 @@ Designed and shipped a full-stack ML system end-to-end: from KDE model training 
 
 <br/>
 
-> NLP pipeline for classifying and analyzing customer support dialogues at scale, automating manual feedback processing for a major delivery service.
+> ML/NLP work on classification of customer support dialogues and development of knowledge-base RAG systems.
 
 <br/>
 
 | Aspect | Details |
 |:---|:---|
 | **Stack** | `Python` · `scikit-learn` · `Pandas` · `NLP` · `FastAPI` |
-| **Scope** | Classification and analysis of customer support dialogues and feedback |
-| **Approach** | Transformed service quality metrics (CSI, NPS, FCR) into features and target variables for predictive models |
-| **Impact** | Automated manual feedback processing, enabling data-driven quality improvements |
+| **Scope** | ML/NLP classification and thematic grouping of customer support feedback; RAG development and testing for knowledge-base retrieval |
+| **Background** | Customer service analytics: CSI, NPS, FCR, reports and thematic grouping of feedback |
+| **Current role** | ML Engineer since March 2026 |
 | **Repository** | [![GitHub](https://img.shields.io/badge/Internal_Project-6d28d9?style=flat-square&logo=lock&logoColor=white&labelColor=0d1117)](#) |
 
 <br/>
 
-Built ML models for automated classification of customer support interactions. Engineered features from service quality metrics, validated models with relevant evaluation metrics, and integrated the pipeline into the team's analytics workflow.
+Developing ML models for automated text classification and RAG systems for relevant knowledge-base retrieval and LLM-assisted answers. No employer-internal data or metrics are disclosed.
 
 </details>
 
@@ -303,9 +312,9 @@ Built ML models for automated classification of customer support interactions. E
 
 | Recognition | Details |
 |:---:|:---|
-| 🚀 **ML in Production** | Designed & shipped ABS VPN with ML-powered obfuscation — defeated real ISP DPI |
-| 📈 **Analyst → ML Engineer** | Grew from service analyst to ML Engineer in 6 months at Самокат |
-| 🎓 **Karpov.Courses** | Completed practical Machine Learning / Data Science track |
+| 🔬 **RAG evaluation** | Compared retrieval and reranking approaches on a held-out Russian benchmark in Tessera |
+| 📈 **Analyst → ML Engineer** | Transitioned from Junior Customer Service Methodologist (Dec 2025–Mar 2026) to ML Engineer (Mar 2026–present) at Samokat |
+| 🎓 **Karpov.Courses** | Machine Learning / Data Science coursework |
 | 🌐 **Bilingual (C1 English)** | Fluent technical English — docs, papers, communication |
 | 🏀 **Basketball Coach** | 2 years coaching — leadership, team management, discipline |
 
@@ -323,7 +332,7 @@ Built ML models for automated classification of customer support interactions. E
 
 <div align="center">
 
-## <img src="https://media.giphy.com/media/3orifgYbnsq43eFsdO/giphy.gif" width="30"> &nbsp; Certifications
+## <img src="https://media.giphy.com/media/3orifgYbnsq43eFsdO/giphy.gif" width="30"> &nbsp; Education &amp; Coursework
 
 </div>
 
@@ -359,6 +368,8 @@ Built ML models for automated classification of customer support interactions. E
 <div align="center">
 
 ## <img src="https://media.giphy.com/media/WFZvB7VIXBgiz3oDXE/giphy.gif" width="30"> &nbsp; Coding Profiles
+
+[UniLabs — public university programming projects](https://github.com/levqick/UniLabs)
 
 </div>
 
@@ -423,12 +434,12 @@ Built ML models for automated classification of customer support interactions. E
 Learning:
   - Deep Learning architectures (Transformers, Attention, CNNs)
   - MLOps & model serving (FastAPI, Docker, CI/CD)
-  - Advanced NLP — text classification, embeddings, fine-tuning
+  - Advanced NLP — text classification, embeddings, retrieval
 
 Building:
-  - Production ML systems at Самокат (NLP for customer analytics)
-  - ABS VPN — ML-driven traffic obfuscation (shipped & running)
-  - Open-source ML tools and experiments
+  - NLP classification and knowledge-base RAG at Samokat
+  - Tessera — LLM routing, document retrieval, evaluation
+  - Bachelor's research — LLM-as-a-judge and conformal risk control
 
 Exploring:
   - Large Language Models & RAG pipelines
@@ -436,8 +447,8 @@ Exploring:
   - Kaggle competitions & competitive ML
 
 Open To:
-  - ML Engineer / Data Scientist roles
-  - Research collaborations (NLP, CV)
+  - Junior AI / ML Engineer roles
+  - Research collaborations (NLP, LLM, RAG)
   - Open-source AI/ML contributions
   - Mentorship & knowledge exchange
 ```
